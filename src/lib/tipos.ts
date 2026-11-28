@@ -3,7 +3,7 @@ export type Modalidad = "Mesa" | "Para llevar";
 export type EstadoComanda = "Pendiente" | "En preparación" | "Listo";
 
 export type Producto = { id: string; nombre: string; categoria: string; area: Area; precio_venta: number };
-export type LineaPedido = { producto_id: string; cantidad: number };
+export type LineaPedido = { producto_id: string; cantidad: number; nota?: string };
 export type Alerta = { insumo_id: string; nombre: string; stock: number; stock_minimo: number; unidad: string };
 export type ResultadoPedido = { pedido_id: number; numero: number; total: number; alertas: Alerta[] };
 

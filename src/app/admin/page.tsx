@@ -3,6 +3,7 @@ import { useState } from "react";
 import { actualizarPrecio, pedirRecomendaciones, reiniciarDemo, revisarRecomendacion } from "@/app/acciones";
 import { useI18n } from "@/i18n/I18n";
 import { useTablaEnVivo } from "@/lib/useTablaEnVivo";
+import { playSound } from "@/lib/sound";
 import type { CostoProducto, EstadoInsumo, Recomendacion } from "@/lib/tipos";
 
 type Panel = { inventario: EstadoInsumo[]; costos: CostoProducto[]; recos: Recomendacion[]; ventas: number; pedidos: number };
@@ -41,7 +42,8 @@ export default function Admin() {
   async function ejecutar(clave: string, fn: () => Promise<{ ok: boolean; error?: string }>) {
     setOcupado(clave); setError(null);
     const r = await fn();
-    if (!r.ok) setError(r.error ?? "Error");
+    if (!r.ok) { setError(r.error ?? "Error"); playSound("error"); }
+    else playSound(clave === "precio" ? "priceUpdate" : clave === "reset" ? "resetDemo" : clave.startsWith("rev") ? "aiApprove" : "orderConfirm");
     setOcupado(null); recargar();
   }
 
