@@ -12,7 +12,7 @@ A las 12:00 del sábado 28 (congelamiento de código): una app desplegada que ej
 
 ## Decisiones tomadas
 
-- **Stack**: Next.js 16 (App Router) + TypeScript + Tailwind + shadcn/ui + Supabase (Postgres + Realtime) + Vercel.
+- **Stack**: Next.js 16 (App Router) + TypeScript + Tailwind + Supabase (Postgres + Realtime) + Vercel.
 - **Desde cero** sobre plantillas open source estándar, sin hacer fork de un POS/ERP.
 - **IA**: opción 1 del reto, compras inteligentes, con Gemini vía AI Studio (ver ADR 0004).
 - **Roles sin login**: selector inicial `/mesero`, `/cocina`, `/admin`.
