@@ -1,10 +1,20 @@
-import { createClient } from "@supabase/supabase-js";
+import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 
 const url = process.env.NEXT_PUBLIC_SUPABASE_URL!;
 
-/** Cliente del navegador: clave publicable, solo lectura (RLS) + Realtime. */
-export function supabaseNavegador() {
-  return createClient(url, process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY!);
+let clienteNavegador: SupabaseClient | null = null;
+
+/** Cliente del navegador: clave publicable, solo lectura (RLS) + Realtime (singleton en navegador). */
+export function supabaseNavegador(): SupabaseClient {
+  if (typeof window === "undefined") {
+    return createClient(url, process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY!, {
+      auth: { persistSession: false },
+    });
+  }
+  if (!clienteNavegador) {
+    clienteNavegador = createClient(url, process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY!);
+  }
+  return clienteNavegador;
 }
 
 /** Cliente del servidor: clave secreta. Solo se usa en Server Actions. */

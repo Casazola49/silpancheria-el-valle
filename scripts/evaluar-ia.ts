@@ -22,7 +22,8 @@ const escenarios: { nombre: string; idioma: "es" | "en"; contexto: ContextoInsum
 ];
 
 const filas: string[] = [];
-let total = 0, validas = 0, latencias: number[] = [];
+let total = 0, validas = 0;
+const latencias: number[] = [];
 for (const e of escenarios) {
   const t0 = Date.now();
   try {
