@@ -30,6 +30,8 @@ Navegador (Next.js, celular o PC)
 - **Reglas deterministas en Postgres** (`supabase/migrations/`): `confirmar_pedido` inserta pedido, líneas y comandas y descuenta el inventario **en una sola transacción**, bloqueando las filas de insumos para que los pedidos simultáneos no choquen. Los costos y márgenes se calculan con `numeric` en la vista `costos_productos` ([ADR 0001](docs/adr/0001-calculos-deterministas-en-postgres.md)).
 - **Un pedido se divide en comandas por área**: los platos van a Cocina y las bebidas a Barra ([GLOSSARY.md](GLOSSARY.md)).
 - **Envases**: 1 envase desechable por plato en pedidos Para llevar.
+- **Notas por línea** ("sin ensalada", sabor de la soda): Cocina/Barra las ven en la comanda junto a un cronómetro (ámbar a los 10 min, rojo a los 15). Las notas son informativas: **no** cambian el descuento de inventario, que sigue la receta.
+- **Sonidos** sintetizados con Web Audio API (se pueden silenciar desde el encabezado).
 
 ## IA: qué módulo la usa y cuál no
 
@@ -96,6 +98,8 @@ Botón **ES/EN** arriba a la derecha: interfaz y justificación de la IA en ingl
 - Sin autenticación: los roles se eligen en la pantalla inicial. El siguiente paso es Supabase Auth con políticas RLS por rol.
 - No hay cancelación ni edición de pedidos ([ADR 0002](docs/adr/0002-descuento-al-confirmar-pedido.md)).
 - Aprobar una recomendación no registra la compra ni repone el stock.
+- Una nota como "sin huevo" no ajusta el inventario.
+- Siguientes pasos: tiempo estimado configurable por plato, edición del menú y las recetas desde Admin con historial de cambios, y modo sin conexión (PWA con cola local de pedidos).
 
 ## Documentación
 
