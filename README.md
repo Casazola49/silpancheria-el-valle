@@ -77,7 +77,7 @@ Variables (`.env.example`):
 | `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Clave publicable (solo lectura) |
 | `SUPABASE_SECRET_KEY` | Clave secreta, solo en el servidor |
 | `GEMINI_API_KEY` | Clave de Google AI Studio |
-| `GEMINI_MODEL` | Modelo (por defecto `gemini-flash-latest`) |
+| `GEMINI_MODEL` | Modelo (por defecto `gemini-3.5-flash-lite`, con respaldo a `gemini-3.5-flash`) |
 
 ## Cómo ejecutar la demo (Caso Práctico)
 

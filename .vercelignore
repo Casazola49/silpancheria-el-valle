@@ -1,0 +1,4 @@
+.codegraph
+.env*
+node_modules
+.next

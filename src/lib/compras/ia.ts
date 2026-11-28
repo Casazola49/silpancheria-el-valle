@@ -2,7 +2,9 @@ import { GoogleGenAI, Type } from "@google/genai";
 import { esquemaRespuestaIA, type RespuestaIA } from "./validar";
 import type { ContextoInsumo } from "./contexto";
 
-export const MODELO = process.env.GEMINI_MODEL || "gemini-flash-latest";
+export const MODELO = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
+/** Si el modelo principal falla (saturado, no disponible), se intenta el siguiente. */
+const MODELOS = [...new Set([MODELO, "gemini-3.5-flash-lite", "gemini-3.5-flash"])];
 
 const esquemaGemini = {
   type: Type.OBJECT,
@@ -43,12 +45,20 @@ export async function recomendarConIA(contexto: ContextoInsumo[], idioma: "es" |
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) throw new Error("Falta GEMINI_API_KEY");
   const ai = new GoogleGenAI({ apiKey });
-  const llamada = ai.models.generateContent({
-    model: MODELO,
-    contents: construirPrompt(contexto, idioma),
-    config: { responseMimeType: "application/json", responseSchema: esquemaGemini, temperature: 0.2 },
-  });
-  const tiempo = new Promise<never>((_, rej) => setTimeout(() => rej(new Error("La IA tardó más de 25 s")), 25_000));
-  const res = await Promise.race([llamada, tiempo]);
-  return esquemaRespuestaIA.parse(JSON.parse(res.text ?? ""));
+  let ultimoError: unknown;
+  for (const model of MODELOS) {
+    try {
+      const llamada = ai.models.generateContent({
+        model,
+        contents: construirPrompt(contexto, idioma),
+        config: { responseMimeType: "application/json", responseSchema: esquemaGemini, temperature: 0.2 },
+      });
+      const tiempo = new Promise<never>((_, rej) => setTimeout(() => rej(new Error(`${model} tardó más de 12 s`)), 12_000));
+      const res = await Promise.race([llamada, tiempo]);
+      return esquemaRespuestaIA.parse(JSON.parse(res.text ?? ""));
+    } catch (e) {
+      ultimoError = e;
+    }
+  }
+  throw ultimoError;
 }
