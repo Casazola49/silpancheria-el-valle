@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "caso-practico": "bun scripts/caso-practico.ts",
-    "test": "bun test"
+    "test": "bun test",
+    "evaluar-ia": "bun scripts/evaluar-ia.ts"
   },
   "dependencies": {
     "@google/genai": "^3.6.1",
