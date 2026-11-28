@@ -1,0 +1,3 @@
+# Descuento de inventario y costos se calculan en Postgres, en una sola transacción
+
+El reto exige que descontar inventario y recalcular costos sean reglas deterministas, y el caso práctico registra tres pedidos simultáneos. Por eso la confirmación de un pedido es una función SQL (`confirmar_pedido`) que inserta el pedido, sus comandas y descuenta el stock en una sola transacción, y los costos se calculan con `numeric` y `round()` de Postgres. Descartamos calcular en JavaScript porque `(9.545).toFixed(2)` da `9.54` mientras el documento oficial del reto dice `9.55` (Trancapecho), y porque sin transacción dos pedidos simultáneos podrían leer el mismo stock.
