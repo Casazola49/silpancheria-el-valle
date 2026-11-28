@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "caso-practico": "bun scripts/caso-practico.ts",
+    "test": "bun test"
   },
   "dependencies": {
     "@google/genai": "^3.6.1",
