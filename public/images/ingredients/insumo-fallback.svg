@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF6F0"/>
+      <stop offset="100%" stop-color="#EDE2D3"/>
+    </linearGradient>
+    <linearGradient id="jar" x1="18" y1="22" x2="46" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#E7DAC8"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)" stroke="#DFD0BC" stroke-width="1.5"/>
+  <!-- Artisan pantry jar lid -->
+  <rect x="21" y="13" width="22" height="6" rx="2.5" fill="#B45309"/>
+  <rect x="23" y="19" width="18" height="3.5" fill="#D97706"/>
+  <!-- Stoneware pantry jar body -->
+  <rect x="17" y="22.5" width="30" height="29" rx="7" fill="url(#jar)" stroke="#C8B49B" stroke-width="1.5"/>
+  <!-- Warm woven label band -->
+  <rect x="21" y="31" width="22" height="12" rx="3" fill="#FEF3C7" stroke="#E5C08D" stroke-width="1.2"/>
+  <path d="M27 37L32 34L37 37L32 40Z" fill="#C2410C"/>
+</svg>

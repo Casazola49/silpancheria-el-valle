@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFBF2"/>
+      <stop offset="100%" stop-color="#F6E6CA"/>
+    </linearGradient>
+    <linearGradient id="crumb" x1="16" y1="16" x2="48" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5B959"/>
+      <stop offset="100%" stop-color="#C87A24"/>
+    </linearGradient>
+    <linearGradient id="bowl" x1="14" y1="34" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#57534E"/>
+      <stop offset="100%" stop-color="#292524"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)" stroke="#E9D2AA" stroke-width="1.5"/>
+  <!-- Golden toasted breadcrumb mound -->
+  <path d="M14 34C15.5 22 23 16 32 16C41 16 48.5 22 50 34Z" fill="url(#crumb)"/>
+  <!-- Granular crumb flecks -->
+  <g fill="#FEF3C7" fill-opacity="0.85">
+    <circle cx="24" cy="24" r="1.4"/>
+    <circle cx="31" cy="20.5" r="1.5"/>
+    <circle cx="38" cy="23.5" r="1.3"/>
+    <circle cx="28" cy="29" r="1.5"/>
+    <circle cx="35.5" cy="28" r="1.4"/>
+    <circle cx="42" cy="29.5" r="1.2"/>
+  </g>
+  <g fill="#92400E" fill-opacity="0.55">
+    <circle cx="27" cy="25.5" r="1.2"/>
+    <circle cx="34" cy="24.5" r="1.3"/>
+    <circle cx="22" cy="29" r="1.2"/>
+    <circle cx="39" cy="27.5" r="1.1"/>
+  </g>
+  <!-- Dark stoneware prep bowl -->
+  <path d="M12 33.5H52C51.4 43.2 43.2 49.5 32 49.5C20.8 49.5 12.6 43.2 12 33.5Z" fill="url(#bowl)"/>
+  <path d="M16 37.5H48" stroke="#A8A29E" stroke-opacity="0.45" stroke-width="1.4" stroke-linecap="round"/>
+  <!-- Loose golden crumbs beside bowl -->
+  <circle cx="15" cy="51" r="1.4" fill="#D97706"/>
+  <circle cx="19" cy="52.5" r="1.1" fill="#B45309"/>
+  <circle cx="49" cy="51.5" r="1.3" fill="#D97706"/>
+</svg>

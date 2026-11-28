@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <radialGradient id="surface" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFBF5"/>
+      <stop offset="100%" stop-color="#EDE1D0"/>
+    </radialGradient>
+    <linearGradient id="drink" x1="92" y1="86" x2="164" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#surface)"/>
+  <!-- Stoneware coaster -->
+  <ellipse cx="128" cy="204" rx="64" ry="18" fill="#D7C7B2" fill-opacity="0.55"/>
+  <ellipse cx="128" cy="200" rx="58" ry="15" fill="#F5ECE0" stroke="#D6C4AE" stroke-width="2"/>
+  <!-- Citrus wheel garnish -->
+  <circle cx="164" cy="72" r="28" fill="#EA580C"/>
+  <circle cx="164" cy="72" r="23" fill="#FEF3C7"/>
+  <circle cx="164" cy="72" r="19" fill="#F97316"/>
+  <path d="M164 53V91M145 72H183M150.5 58.5L177.5 85.5M177.5 58.5L150.5 85.5" stroke="#FEF3C7" stroke-width="2.2"/>
+  <!-- Tall clear glass -->
+  <path d="M84 68H172L159 196C158.2 203 152.2 208 145 208H111C103.8 208 97.8 203 97 196L84 68Z" fill="#FFFFFF" fill-opacity="0.68" stroke="#CBD5E1" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Fresh beverage liquid -->
+  <path d="M89.5 92H166.5L155.5 192.5C154.9 197.5 150.7 201 145.7 201H110.3C105.3 201 101.1 197.5 100.5 192.5L89.5 92Z" fill="url(#drink)"/>
+  <ellipse cx="128" cy="92" rx="38.5" ry="7" fill="#FDE68A"/>
+  <!-- Ice cubes -->
+  <rect x="102" y="102" width="24" height="24" rx="5" transform="rotate(-12 102 102)" fill="#FFFBEB" fill-opacity="0.55"/>
+  <rect x="130" y="114" width="22" height="22" rx="5" transform="rotate(14 130 114)" fill="#FFFBEB" fill-opacity="0.48"/>
+  <rect x="112" y="138" width="20" height="20" rx="5" transform="rotate(-6 112 138)" fill="#FFFBEB" fill-opacity="0.35"/>
+  <!-- Glass specular shine & fizz -->
+  <path d="M98 78L107 186" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.65"/>
+  <circle cx="144" cy="166" r="4" fill="#FEF3C7" opacity="0.8"/>
+  <circle cx="136" cy="179" r="3" fill="#FEF3C7" opacity="0.75"/>
+  <circle cx="148" cy="150" r="2.5" fill="#FEF3C7" opacity="0.7"/>
+</svg>

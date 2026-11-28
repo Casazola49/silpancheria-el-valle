@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEFCE8"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+    <linearGradient id="oil" x1="20" y1="28" x2="44" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)" stroke="#FDE68A" stroke-width="1.5"/>
+  <!-- Cork stopper -->
+  <rect x="27.5" y="10" width="9" height="6.5" rx="2" fill="#B47B46" stroke="#8C592C" stroke-width="1.2"/>
+  <!-- Glass cruet neck & rounded body -->
+  <path d="M27.5 16.5H36.5V22.5C36.5 24.5 45.5 28 45.5 38.5C45.5 47.2 40.2 52 32 52C23.8 52 18.5 47.2 18.5 38.5C18.5 28 27.5 24.5 27.5 22.5V16.5Z" fill="#FFFFFF" fill-opacity="0.72" stroke="#D4B475" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Golden vegetable frying oil fill -->
+  <path d="M20.2 35H43.8C44 36.2 44.1 37.3 44.1 38.5C44.1 46 39.3 50.4 32 50.4C24.7 50.4 19.9 46 19.9 38.5C19.9 37.3 20 36.2 20.2 35Z" fill="url(#oil)"/>
+  <ellipse cx="32" cy="35" rx="11.8" ry="2.6" fill="#FEF08A"/>
+  <!-- Sunlit specular highlight + golden oil droplet -->
+  <path d="M23.5 30C22.2 33 21.8 39 23.2 44.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M49 24C49 24 53 28.5 53 31C53 33.2 51.2 35 49 35C46.8 35 45 33.2 45 31C45 28.5 49 24 49 24Z" fill="#F59E0B" stroke="#D97706" stroke-width="1"/>
+</svg>

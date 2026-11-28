@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <linearGradient id="juice" x1="22" y1="26" x2="40" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)" stroke="#BAE6FD" stroke-width="1.5"/>
+  <!-- Orange wheel on rim -->
+  <circle cx="42" cy="21" r="8.5" fill="#EA580C"/>
+  <circle cx="42" cy="21" r="6.8" fill="#FEF3C7"/>
+  <circle cx="42" cy="21" r="5.6" fill="#F97316"/>
+  <path d="M42 15.4V26.6M36.4 21H47.6M38 17L46 25M46 17L38 25" stroke="#FEF3C7" stroke-width="1"/>
+  <!-- Straw -->
+  <path d="M24 10L28.5 23" stroke="#0284C7" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Tall chilled glass -->
+  <path d="M20 21H42L39.2 51.5C39 53 37.8 54 36.3 54H25.7C24.2 54 23 53 22.8 51.5L20 21Z" fill="#FFFFFF" fill-opacity="0.72" stroke="#7DD3FC" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Citrus juice fill -->
+  <path d="M21.4 28H40.6L38.3 50.5C38.2 51.4 37.4 52.1 36.5 52.1H25.5C24.6 52.1 23.8 51.4 23.7 50.5L21.4 28Z" fill="url(#juice)"/>
+  <!-- Ice cubes -->
+  <rect x="24.5" y="30" width="6.5" height="6.5" rx="1.6" transform="rotate(-10 24.5 30)" fill="#FFFBEB" fill-opacity="0.58"/>
+  <rect x="31.5" y="33.5" width="6" height="6" rx="1.5" transform="rotate(14 31.5 33.5)" fill="#FFFBEB" fill-opacity="0.5"/>
+  <!-- Glass specular sheen & bubbles -->
+  <path d="M24 24L25.5 47" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <circle cx="34.5" cy="45" r="1.4" fill="#FEF3C7" opacity="0.85"/>
+  <circle cx="31.2" cy="48" r="1" fill="#FEF3C7" opacity="0.8"/>
+</svg>

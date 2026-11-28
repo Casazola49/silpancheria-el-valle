@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#F2EAE0"/>
+    </linearGradient>
+    <linearGradient id="bowl" x1="14" y1="32" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#9A3412"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)" stroke="#E5D8C7" stroke-width="1.5"/>
+  <!-- Fluffy steamed white rice mound -->
+  <path d="M15 33C15 21 22.5 14 32 14C41.5 14 49 21 49 33Z" fill="#FFFFFF" stroke="#E5DDD2" stroke-width="1.4"/>
+  <!-- Subtle individual rice grain texture -->
+  <g fill="#E7DFD3">
+    <ellipse cx="25" cy="24" rx="2.3" ry="1.1" transform="rotate(-20 25 24)"/>
+    <ellipse cx="32" cy="20" rx="2.4" ry="1.1" transform="rotate(15 32 20)"/>
+    <ellipse cx="38" cy="25" rx="2.3" ry="1.1" transform="rotate(-12 38 25)"/>
+    <ellipse cx="29" cy="28" rx="2.4" ry="1.1" transform="rotate(22 29 28)"/>
+    <ellipse cx="36" cy="29.5" rx="2.3" ry="1.1" transform="rotate(-18 36 29.5)"/>
+    <ellipse cx="22" cy="29.5" rx="2.2" ry="1.1" transform="rotate(10 22 29.5)"/>
+    <ellipse cx="42" cy="29" rx="2.1" ry="1.1" transform="rotate(24 42 29)"/>
+  </g>
+  <!-- Artisan terracotta bowl -->
+  <path d="M12 32.5H52C51.5 42.8 43.2 49.5 32 49.5C20.8 49.5 12.5 42.8 12 32.5Z" fill="url(#bowl)"/>
+  <rect x="23" y="48.5" width="18" height="3.5" rx="1.75" fill="#7C2D12"/>
+  <path d="M16 36.5H48" stroke="#FDE68A" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round"/>
+</svg>

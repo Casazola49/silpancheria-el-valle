@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <radialGradient id="surface" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFBF5"/>
+      <stop offset="100%" stop-color="#EDE1D0"/>
+    </radialGradient>
+    <linearGradient id="plate" x1="48" y1="54" x2="208" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E8DBCA"/>
+    </linearGradient>
+    <linearGradient id="cutlet" x1="74" y1="90" x2="188" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E58B27"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#surface)"/>
+  <!-- Soft contact shadow -->
+  <ellipse cx="132" cy="142" rx="88" ry="82" fill="#78716C" fill-opacity="0.16"/>
+  <!-- Artisan stoneware plate -->
+  <circle cx="128" cy="130" r="84" fill="url(#plate)" stroke="#D7C7B2" stroke-width="3"/>
+  <circle cx="128" cy="130" r="66" fill="#FAF4EB" stroke="#E5D5C0" stroke-width="2"/>
+  <!-- Rice & golden potato slices peeking underneath -->
+  <circle cx="96" cy="108" r="24" fill="#FFFDF9" stroke="#EFE6D8" stroke-width="2"/>
+  <ellipse cx="164" cy="112" rx="22" ry="15" transform="rotate(18 164 112)" fill="#FBBF24" stroke="#D97706" stroke-width="2"/>
+  <ellipse cx="160" cy="156" rx="21" ry="14" transform="rotate(-14 160 156)" fill="#F59E0B" stroke="#B45309" stroke-width="2"/>
+  <ellipse cx="92" cy="154" rx="20" ry="13" transform="rotate(20 92 154)" fill="#FBBF24" stroke="#D97706" stroke-width="2"/>
+  <!-- Crispy golden breaded cutlet -->
+  <path d="M76 126C78 96 112 86 144 92C174 98 186 122 178 148C170 172 132 180 100 170C78 163 74 146 76 126Z" fill="url(#cutlet)" stroke="#92400E" stroke-width="2.5"/>
+  <!-- Sunny-side-up fried egg -->
+  <path d="M98 125C101 106 125 100 144 108C160 115 162 135 151 146C140 156 114 156 102 145C96 139 96 132 98 125Z" fill="#FFFDF9" stroke="#F3E8D7" stroke-width="2"/>
+  <circle cx="127" cy="127" r="14.5" fill="#F59E0B"/>
+  <circle cx="125" cy="124" r="11" fill="#FBBF24"/>
+  <ellipse cx="122" cy="120" rx="4.5" ry="2.5" transform="rotate(-24 122 120)" fill="#FEF9C3" fill-opacity="0.85"/>
+  <!-- Cochabambino sarza garnish (tomato, red onion, locoto) -->
+  <rect x="136" y="138" width="12" height="10" rx="3" transform="rotate(12 136 138)" fill="#DC2626"/>
+  <rect x="116" y="146" width="11" height="9" rx="3" transform="rotate(-15 116 146)" fill="#EF4444"/>
+  <rect x="148" y="128" width="9" height="8" rx="2.5" transform="rotate(24 148 128)" fill="#16A34A"/>
+  <path d="M108 142C116 137 125 139 131 145" stroke="#9D174D" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M132 152C141 149 150 152 155 157" stroke="#BE185D" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="145" cy="148" r="3.5" fill="#15803D"/>
+</svg>

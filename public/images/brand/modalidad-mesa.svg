@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFBF5"/>
+      <stop offset="100%" stop-color="#F2E7D8"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="16" y1="22" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E7DAC8"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)" stroke="#E3D3BE" stroke-width="1.5"/>
+  <!-- Soft warm steam curls -->
+  <path d="M25 18C25 15.5 27.5 14.5 27.5 12" stroke="#D97706" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+  <path d="M32 16.5C32 13.8 34.5 12.8 34.5 10" stroke="#C2410C" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  <path d="M39 18C39 15.5 41.5 14.5 41.5 12" stroke="#D97706" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+  <!-- Table surface shadow -->
+  <ellipse cx="32" cy="49.5" rx="20" ry="3.8" fill="#78716C" fill-opacity="0.18"/>
+  <!-- Ceramic dinner plate -->
+  <circle cx="32" cy="36" r="14.5" fill="url(#rim)" stroke="#D6C4AE" stroke-width="1.5"/>
+  <circle cx="32" cy="36" r="10.2" fill="#FEF3C7" stroke="#E5C89E" stroke-width="1"/>
+  <!-- Stylized silpancho cutlet + fried egg -->
+  <ellipse cx="32" cy="36.5" rx="7.6" ry="6.2" fill="#D97706"/>
+  <ellipse cx="32" cy="36" rx="6.5" ry="5.1" fill="#F59E0B"/>
+  <path d="M28.5 35C28.5 32.8 30.8 31.8 32.8 32.3C35.2 32.9 36.2 35.1 35.1 37C34.2 38.6 31.8 39.2 30 38.5C28.7 38 28.5 36.4 28.5 35Z" fill="#FFFFFF"/>
+  <circle cx="32.2" cy="35.3" r="2.1" fill="#EA580C"/>
+  <!-- Fork (left) -->
+  <g stroke="#57534E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12.5 23V30.5C12.5 32.4 14 33.8 15.8 33.8"/>
+    <path d="M15.8 23V48.5"/>
+    <path d="M19 23V30.5C19 32.4 17.6 33.8 15.8 33.8"/>
+  </g>
+  <!-- Knife (right) -->
+  <path d="M51 23C53.2 25.5 53.6 30.5 52.8 35H49.5V23.8C49.5 23.2 50.4 22.4 51 23Z" fill="#78716C"/>
+  <path d="M51.2 34.5V48.5" stroke="#57534E" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D95F2B"/>
+      <stop offset="100%" stop-color="#9A3412"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="32" y1="12" x2="32" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="16" y1="38" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#EFE3D3"/>
+    </linearGradient>
+  </defs>
+  <!-- Warm terracotta artisan medallion -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)"/>
+  <rect x="5" y="5" width="54" height="54" rx="13" stroke="#FDE68A" stroke-opacity="0.38" stroke-width="1.25"/>
+  <!-- Andean Valley Sun -->
+  <circle cx="32" cy="23" r="9.5" fill="url(#sun)"/>
+  <g stroke="#FEF08A" stroke-width="1.6" stroke-linecap="round" opacity="0.85">
+    <line x1="32" y1="9.5" x2="32" y2="11.5"/>
+    <line x1="21" y1="13" x2="22.6" y2="14.5"/>
+    <line x1="43" y1="13" x2="41.4" y2="14.5"/>
+    <line x1="17" y1="22" x2="19.2" y2="22.3"/>
+    <line x1="47" y1="22" x2="44.8" y2="22.3"/>
+  </g>
+  <!-- Tunari mountain silhouette -->
+  <path d="M10 38L22.5 24.5L31 32.5L40.5 22L54 38Z" fill="#431407" fill-opacity="0.88"/>
+  <path d="M22.5 24.5L26.5 28.8L23 29.8L19.5 27.8Z" fill="#FFF7ED" fill-opacity="0.35"/>
+  <path d="M40.5 22L44.5 26.8L40.8 27.6L37.5 25.5Z" fill="#FFF7ED" fill-opacity="0.4"/>
+  <!-- Artisan stoneware plate + golden silpancho silhouette -->
+  <ellipse cx="32" cy="43.5" rx="20" ry="7.2" fill="url(#plate)"/>
+  <ellipse cx="32" cy="42.4" rx="14.2" ry="4.5" fill="#B45309"/>
+  <ellipse cx="32" cy="41.6" rx="12.5" ry="3.7" fill="#D97706"/>
+  <!-- Sunny egg highlight + fresh locoto/tomato dots -->
+  <ellipse cx="31.5" cy="40.8" rx="5.2" ry="2.2" fill="#FFFBEB"/>
+  <circle cx="31.8" cy="40.5" r="1.8" fill="#F59E0B"/>
+  <circle cx="38.2" cy="41.5" r="1.1" fill="#DC2626"/>
+  <circle cx="36.1" cy="42.5" r="1" fill="#16A34A"/>
+  <circle cx="25.8" cy="41.8" r="1" fill="#DC2626"/>
+  <!-- Subtle Andean woven diamond accents -->
+  <path d="M25 53L27 51.4L29 53L27 54.6Z" fill="#FDE68A" fill-opacity="0.75"/>
+  <path d="M30 53L32 51.2L34 53L32 54.8Z" fill="#FEF08A"/>
+  <path d="M35 53L37 51.4L39 53L37 54.6Z" fill="#FDE68A" fill-opacity="0.75"/>
+</svg>
